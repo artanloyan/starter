@@ -1,0 +1,238 @@
+{
+    "country_code": "et",
+    "name": "Ethiopia - Chart of Accounts",
+    "tree": {
+        "Assets": {
+            "Current Assets": {
+                "Cash and Cash Equivalents": {
+                    "Cash in Hand": {
+                        "account_type": "Cash",
+                        "account_number": "1000"
+                    },
+                    "Cash at Bank": {
+                        "account_type": "Bank",
+                        "account_number": "1001"
+                    },
+                    "Short-term Investments": {
+                        "account_type": "Investment",
+                        "account_number": "1002"
+                    }
+                },
+                "Accounts Receivable": {
+                    "Trade Receivable": {
+                        "account_type": "Receivable",
+                        "account_number": "1100"
+                    },
+                    "Other Receivable": {
+                        "account_type": "Receivable",
+                        "account_number": "1101"
+                    }
+                },
+                "Inventory": {
+                    "Stock in Hand": {
+                        "account_type": "Stock",
+                        "account_number": "1200"
+                    },
+                    "Work in Progress": {
+                        "account_type": "Stock",
+                        "account_number": "1201"
+                    }
+                },
+                "Prepaid Expenses": {
+                    "Prepaid Rent": {
+                        "account_type": "Prepaid",
+                        "account_number": "1300"
+                    },
+                    "Prepaid Insurance": {
+                        "account_type": "Prepaid",
+                        "account_number": "1301"
+                    }
+                }
+            },
+            "Fixed Assets": {
+                "Property, Plant, and Equipment": {
+                    "Land": {
+                        "account_type": "Asset",
+                        "account_number": "1500"
+                    },
+                    "Building": {
+                        "account_type": "Asset",
+                        "account_number": "1501"
+                    }
+                },
+                "Accumulated Depreciation": {
+                    "Depreciation on Land": {
+                        "account_type": "Depreciation",
+                        "account_number": "1600"
+                    },
+                    "Depreciation on Building": {
+                        "account_type": "Depreciation",
+                        "account_number": "1601"
+                    }
+                }
+            }
+        },
+        "Liabilities": {
+            "Current Liabilities": {
+                "Accounts Payable": {
+                    "Trade Payable": {
+                        "account_type": "Payable",
+                        "account_number": "2000"
+                    },
+                    "Other Payable": {
+                        "account_type": "Payable",
+                        "account_number": "2001"
+                    }
+                },
+                "Short-term Loans": {
+                    "Bank Overdraft": {
+                        "account_type": "Loan",
+                        "account_number": "2100"
+                    },
+                    "Other Short-term Loans": {
+                        "account_type": "Loan",
+                        "account_number": "2101"
+                    }
+                },
+                "Accrued Expenses": {
+                    "Accrued Salaries": {
+                        "account_type": "Accrued",
+                        "account_number": "2200"
+                    },
+                    "Accrued Rent": {
+                        "account_type": "Accrued",
+                        "account_number": "2201"
+                    }
+                }
+            },
+            "Long-term Liabilities": {
+                "Long-term Loans": {
+                    "Mortgage Loan": {
+                        "account_type": "Loan",
+                        "account_number": "2500"
+                    },
+                    "Other Long-term Loans": {
+                        "account_type": "Loan",
+                        "account_number": "2501"
+                    }
+                },
+                "Bonds Payable": {
+                    "Debentures": {
+                        "account_type": "Bond",
+                        "account_number": "2600"
+                    },
+                    "Other Bonds": {
+                        "account_type": "Bond",
+                        "account_number": "2601"
+                    }
+                }
+            }
+        },
+        "Equity": {
+            "Owner's Equity": {
+                "Common Stock": {
+                    "Authorized Capital": {
+                        "account_type": "Equity",
+                        "account_number": "3000"
+                    },
+                    "Issued Capital": {
+                        "account_type": "Equity",
+                        "account_number": "3001"
+                    }
+                },
+                "Retained Earnings": {
+                    "Retained Earnings": {
+                        "account_type": "Equity",
+                        "account_number": "3100"
+                    }
+                }
+            }
+        },
+        "Income": {
+            "Revenue": {
+                "Sales Revenue": {
+                    "Sales of Goods": {
+                        "account_type": "Revenue",
+                        "account_number": "4000"
+                    },
+                    "Sales of Services": {
+                        "account_type": "Revenue",
+                        "account_number": "4001"
+                    }
+                },
+                "Service Revenue": {
+                    "Service Income": {
+                        "account_type": "Revenue",
+                        "account_number": "4100"
+                    }
+                },
+                "Other Income": {
+                    "Interest Income": {
+                        "account_type": "Revenue",
+                        "account_number": "4200"
+                    },
+                    "Rental Income": {
+                        "account_type": "Revenue",
+                        "account_number": "4201"
+                    }
+                }
+            }
+        },
+        "Expenses": {
+            "Operating Expenses": {
+                "Cost of Goods Sold": {
+                    "Direct Materials": {
+                        "account_type": "Expense",
+                        "account_number": "5000"
+                    },
+                    "Direct Labor": {
+                        "account_type": "Expense",
+                        "account_number": "5001"
+                    }
+                },
+                "Salaries Expense": {
+                    "Salaries and Wages": {
+                        "account_type": "Expense",
+                        "account_number": "5100"
+                    },
+                    "Payroll Taxes": {
+                        "account_type": "Expense",
+                        "account_number": "5101"
+                    }
+                },
+                "Rent Expense": {
+                    "Office Rent": {
+                        "account_type": "Expense",
+                        "account_number": "5200"
+                    },
+                    "Warehouse Rent": {
+                        "account_type": "Expense",
+                        "account_number": "5201"
+                    }
+                }
+            },
+            "Non-operating Expenses": {
+                "Interest Expense": {
+                    "Interest on Loans": {
+                        "account_type": "Expense",
+                        "account_number": "5400"
+                    },
+                    "Interest on Credit Cards": {
+                        "account_type": "Expense",
+                        "account_number": "5401"
+                    }
+                },
+                "Depreciation Expense": {
+                    "Depreciation on Equipment": {
+                        "account_type": "Expense",
+                        "account_number": "5500"
+                    },
+                    "Depreciation on Vehicles": {
+                        "account_type": "Expense",
+                        "account_number": "5501"
+                    }
+                }
+            }
+        }
+    }
+}

@@ -140,6 +140,36 @@ app_license = "mit"
 # 	}
 # }
 
+
+
+doc_events = {
+    # "Email Queue": {
+    #     "after_save": "starter.controllers.email_hook.send_all_pending_emails"
+    # },
+
+      "Cash Receipt Voucher": {
+        "on_submit": "starter.controllers.entries.crv_entry.on_submit_gl_entry",
+        # "on_cancel": "starter.controllers.utils.on_cancel_document"
+    },
+
+        "Payment Entry": {
+        "on_submit": "starter.controllers.entries.update.on_submit_document",
+        "on_cancel": "starter.controllers.entries.update.on_cancel_document"
+    },
+        "Journal Entry": {
+        "on_submit": "starter.controllers.entries.je_entry.on_submit_gl_entry",
+        "on_cancel": "starter.controllers.entries.je_entry.on_cancel_document"
+    },
+        "Payroll Order": {
+        "on_submit": "starter.controllers.entries.payroll.create_payroll_ledger",
+        "on_cancel": "starter.controllers.entries.payroll.on_cancel_document"
+    },
+    #     "Purchase Request": {
+    #     "on_update": "starter.buying.doctype.purchase_request.purchase_request.after_workflow_action"
+    # }
+
+}
+
 # Scheduled Tasks
 # ---------------
 
